@@ -1,0 +1,25 @@
+{
+  "name": "pos-warung-seblak-backend",
+  "version": "1.0.0",
+  "description": "REST API POS Warung Seblak (Express + PostgreSQL: Supabase, Neon, atau PGlite lokal)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "dev": "node --env-file-if-exists=.env --watch src/server.js",
+    "db:init": "node --env-file-if-exists=.env src/init-db.js",
+    "reset": "node -e \"require('fs').rmSync('data',{recursive:true,force:true})\""
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.23.1"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "private": true
+}
